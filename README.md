@@ -3,7 +3,7 @@
 **Project Status:** ✅ Completed (Data Quality Investigation Included)
 
 ## 📌 Project Overview
-The original goal of this project was to analyze 200,000 customer support records using Google BigQuery to track operational backlogs and calculate a "Reopened Ticket Rate" across different product categories for business performance reporting.
+The original goal of this project was to analyze 200,000 customer support records using Google BigQuery to track operational backlogs and calculate a "Reopened & Backlog Tickets Rate" across different product categories for business performance reporting.
 
 Methods used:
 
