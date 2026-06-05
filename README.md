@@ -28,7 +28,7 @@ Methods used:
 The project focuses not only on query execution, but also on interpreting results, validating data reliability, and communicating findings through a business lens.
 ---
 
-## 🔍 Data Quality Audit & Synthetic Anomalies (Why This Project is Paused)
+## 🔍 Data Quality Audit & Synthetic Anomalies
 During the Exploratory Data Analysis (EDA) phase, I performed a data integrity check on the baseline distributions and uncovered a critical issue that prevented standard operational modeling:
 
 * **The Discovery:** A statistical profile of the `previous_tickets` column revealed an unnatural, unrealistic uniform distribution. 
