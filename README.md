@@ -7,13 +7,21 @@ The original goal of this project was to analyze 200,000 customer support record
 
 Methods used:
 -Aggregation Functions
+
 -Conditional Aggregation 
+
 -Grouping & Segmentation 
--Sorting & Ranking 
--Distinct Value Analysis 
+
+-Sorting & Ranking
+
+-Distinct Value Analysis
+
 -Business KPI Calculations
+
 -Filtering Logic 
+
 -Exploratory Data Analysis (EDA) 
+
 -Business-Oriented Analysis 
 
 The project focuses not only on query execution, but also on interpreting results, validating data reliability, and communicating findings through a business lens.
